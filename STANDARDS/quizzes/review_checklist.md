@@ -37,6 +37,9 @@
 
 - [ ] The stem asks one clear question.
 - [ ] Necessary assumptions are explicit.
+- [ ] Each question is answerable from the question itself plus generally established disciplinary knowledge and stated course prerequisites; it does not require access to slides, assignments, prior quiz questions, or other class-specific materials.
+- [ ] Every custom function, class, interface, abbreviation, convention, or course-specific term needed to answer the question is defined or demonstrated within the question.
+- [ ] A question does not assume that students remember the behavior of a class-specific example merely because it appeared during instruction.
 - [ ] No irrelevant wording changes the answer.
 - [ ] Pronouns and references have clear antecedents.
 - [ ] Terminology matches instruction.
@@ -91,11 +94,11 @@ Report:
 - import validation performed;
 - assumptions and experimental rules used.
 
-
 ## H. Correction and regression loop
 
 - [ ] Every blocker and major issue was corrected.
 - [ ] Every changed question was solved again independently.
+- [ ] After revision, compare the question with the approved instructional sources to verify that the assessed knowledge was taught. Then verify that the question itself supplies any class-specific information needed to answer it without access to those sources.
 - [ ] Answer totals, points, category counts, answer-position patterns, escaping, and import structure were rechecked globally.
 - [ ] The export was regenerated and structurally validated when applicable.
 - [ ] Review repeated until no blockers or majors remained, or the three-complete-cycle safety cap was reached.

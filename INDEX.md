@@ -1,4 +1,4 @@
-## TeachingAI Repository v1.8.0
+## TeachingAI Repository v1.8.1
 
 ## Purpose
 
@@ -92,4 +92,4 @@ Experiments live in `PROPOSED/` and are inactive by default. They may vary an es
 
 ## Current scope
 
-Version 1.8.0 adds student-observable output-format fairness, confirmed-timeout evidence requirements, expanded autograder regression checks, and synthetic-only reusable fixture rules.
+Version 1.8.1 adds quiz standards for making sure quizzes are standalone and don't depend on class-specific materials.

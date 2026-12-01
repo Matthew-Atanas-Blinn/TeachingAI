@@ -64,6 +64,11 @@ Scale proportionally for shorter quizzes. This is a default, not a requirement w
 - Do not use `all of the above` or `none of the above` when they obscure diagnosis.
 - Avoid answer-position patterns when practical.
 
+### Self-contained disciplinary knowledge
+
+- Every quiz question must be answerable from the information in the question plus generally established knowledge within the assessed discipline and the course’s stated prerequisites. A question must not require access to class-specific slides, examples, assignments, prior quiz questions, the textbook, or undocumented instructor conventions. Any custom function, class, interface, abbreviation, naming convention, or course-specific term needed to answer the question must be defined within the question.
+- Class-specific material may still provide the concept being assessed, but the question must present enough information for a knowledgeable reader who does not have access to those materials. For example, a question may use a custom search function only if its declaration, behavior, or complete relevant implementation is provided.
+
 ## Code formatting
 
 - Visually distinguish code from pedagogical prose by using block code panels or inline code styling only when the text represents source code, a code token, a complete code expression, or a literal program-state expression.
@@ -126,7 +131,6 @@ For every question:
 ## Student-facing transparency
 
 Do not promise an error-free quiz. If a defect is discovered during use, correct it consistently and communicate the correction. AI assistance does not transfer responsibility away from the instructor.
-
 
 ## Iterative generation and review
 
